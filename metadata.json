@@ -1,0 +1,6 @@
+{
+  "name": "Élora Beauty Lounge",
+  "description": "Beverly Hills luxury hair artistry, personalized skincare, and elevated beauty apothecary — where beauty meets its most beautiful expression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

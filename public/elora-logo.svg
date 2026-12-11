@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" role="img" aria-label="Élora Beauty Lounge Logo">
+  <defs>
+    <linearGradient id="eloraGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#CBB28A" />
+      <stop offset="50%" stop-color="#B69A70" />
+      <stop offset="100%" stop-color="#8F754E" />
+    </linearGradient>
+  </defs>
+
+  <!-- Minimalist Architectural Arch & Botanical Crest -->
+  <path
+    d="M294 64 L294 34 C294 18 306 10 320 10 C334 10 346 18 346 34 L346 64"
+    fill="none"
+    stroke="url(#eloraGold)"
+    stroke-width="1.6"
+  />
+  <path
+    d="M320 20 C315 30 315 44 320 54 C325 44 325 30 320 20 Z"
+    fill="none"
+    stroke="url(#eloraGold)"
+    stroke-width="1.2"
+  />
+  <line x1="250" y1="64" x2="390" y2="64" stroke="url(#eloraGold)" stroke-width="0.9" stroke-opacity="0.7" />
+
+  <!-- Primary Brand Wordmark -->
+  <text
+    x="320"
+    y="124"
+    text-anchor="middle"
+    fill="#29221F"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="56"
+    letter-spacing="18"
+    font-weight="400"
+  >
+    ÉLORA
+  </text>
+
+  <!-- Subtitle -->
+  <text
+    x="320"
+    y="156"
+    text-anchor="middle"
+    fill="#B69A70"
+    font-family="'Helvetica Neue', Arial, sans-serif"
+    font-size="13"
+    letter-spacing="7"
+    font-weight="500"
+  >
+    BEAUTY LOUNGE
+  </text>
+
+  <!-- Tagline -->
+  <text
+    x="320"
+    y="196"
+    text-anchor="middle"
+    fill="#5C4F49"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-style="italic"
+    font-size="16"
+    letter-spacing="0.6"
+  >
+    Where Beauty Meets Its Most Beautiful Expression.
+  </text>
+</svg>
